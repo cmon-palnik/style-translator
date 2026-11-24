@@ -1,0 +1,20 @@
+# Environment secrets — never commit
+.env
+
+# Go build artifacts
+/app
+/style-intent-translator
+*.exe
+*.test
+*.out
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local Claude tool configurations
+.claude/
+
+# Local dev container config (kept on this machine only)
+.devcontainer/
